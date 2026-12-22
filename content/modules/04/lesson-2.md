@@ -20,9 +20,9 @@ You don’t have to be sixty-one. People feel this at twenty-two. There’s near
 You can’t go back and be sixteen. You can still:
 
 - go to a prom for adults, and yes, those exist
-- have the sleepover, the matching bracelets, the terrible mustache phase
-- learn makeup badly, on purpose, with friends
-- ask someone to teach you to shave
+- have the sleepover, the matching bracelets, the terrible fashion phase
+- {t: ask someone to teach you to shave}
+- {e: learn makeup badly, on purpose, with friends}
 - buy the toy
 
 It may be wonderful, or it may make you cry in the car. **It can be both, and you can still keep the bracelet.**
@@ -33,8 +33,15 @@ It may be wonderful, or it may make you cry in the car. **It can be both, and yo
     - You can feel tender, angry, or nothing toward who you were.
     - You decide what happens to the pictures.
 
+<div class="only-e" markdown="1">
 !!! story "Mara, fourteen months on estrogen"
     She’s doing well, and she can’t look at her childhood photos. “They’re not me. But they are. That boy went through all of that. He held on for decades so I could be here.” Then she asked, “Is it weird to grieve someone who’s still alive?”
+</div>
+
+<div class="only-t" markdown="1">
+!!! story "Leo, a year on testosterone"
+    His grandmother keeps a photo of him at seven in the hall, in a yellow dress with a missing tooth. He can’t look at it, and he can’t ask her to take it down. “She got me here,” he said, meaning the kid. “She was so tough. Is it weird to miss someone you used to be?”
+</div>
 
 It isn’t weird.
 

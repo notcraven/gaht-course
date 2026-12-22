@@ -2,6 +2,13 @@
    Everything is stored in this browser only. */
 {
   const STEPS = window.BA_STEPS || {};
+  /* A path can order a module's lessons, and leave some out (module.yml: order). STEPS holds only the lessons on this path. */
+  const BASE_STEPS = JSON.parse(JSON.stringify(STEPS));
+  const stepsFor = (m, v) => {
+    const o = ((window.BA_ORDER || {})[m] || {})[v];
+    return o ? o.map((l) => m + "/" + l).concat(BASE_STEPS[m].filter((k) => !k.includes("/lesson-"))) : BASE_STEPS[m].slice();
+  };
+  try { const v = JSON.parse(siStore.getItem("sn-path") || '"all"'); Object.keys(STEPS).forEach((m) => { STEPS[m] = stepsFor(m, v); }); } catch (e) { /* show everything */ }
   const PKEY = "sn-progress-v1";
 
   const store = {
@@ -481,13 +488,13 @@
 
   /* ---------- testosterone / estrogen / everything ---------- */
   const PATHS = { t: "testosterone", e: "estrogen", all: "everything" };
-  /* a path can put a module's lessons in its own order (module.yml: order); numbers, contents, and Next follow it */
-  const baseSteps = JSON.parse(JSON.stringify(STEPS)), ORDER = window.BA_ORDER || {}, TITLES = window.BA_TITLES || {}, NAMES = {};
+  /* numbers, contents, and Next follow the path's own lesson list */
+  const TITLES = window.BA_TITLES || {}, NAMES = {};
   Object.keys(TITLES).forEach((k) => (NAMES[k] = TITLES[k].replace(/^Lesson [\d.]+: /, "")));
   const reorder = (v) => {
-    Object.keys(baseSteps).forEach((m) => {
-      const lessons = (ORDER[m] && ORDER[m][v]) || baseSteps[m].filter((k) => k.includes("/lesson-")).map((k) => k.split("/")[1]);
-      STEPS[m] = lessons.map((l) => m + "/" + l).concat(baseSteps[m].filter((k) => !k.includes("/lesson-")));
+    Object.keys(BASE_STEPS).forEach((m) => {
+      STEPS[m] = stepsFor(m, v);
+      const lessons = STEPS[m].filter((k) => k.includes("/lesson-")).map((k) => k.split("/")[1]);
       lessons.forEach((l, i) => { TITLES[m + "/" + l] = `Lesson ${+m}.${i + 1}: ${NAMES[m + "/" + l]}`; });
     });
     const shell = $("[data-module]");
@@ -496,12 +503,15 @@
     $$(".steps, .lesson-cards").forEach((ol) => {
       steps.forEach((k) => { const li = $(`[data-step="${k}"]`, ol); if (li) ol.append(li); });
       let n = 0;
-      $$("li[data-step*='/lesson-']", ol).forEach((li) => { $(".step-n, .lc-n", li).textContent = `${+m}.${++n}`; });
+      $$("li[data-step*='/lesson-']", ol).forEach((li) => { li.hidden = !steps.includes(li.dataset.step); if (!li.hidden) $(".step-n, .lc-n", li).textContent = `${+m}.${++n}`; });
     });
     const les = $("[data-lesson]"), num = $("[data-lesson-n]");
-    if (les && num) num.textContent = `${+m}.${steps.indexOf(les.dataset.lesson) + 1}`;
+    const count = $("[data-lesson-count]"), off = $("[data-off-path]"), onPath = !les || steps.includes(les.dataset.lesson);
+    if (count) count.textContent = steps.filter((k) => k.includes("/lesson-")).length;
+    if (off) off.hidden = onPath;
+    if (les && num) { if (!num.dataset.base) num.dataset.base = num.textContent; num.textContent = onPath ? `${+m}.${steps.indexOf(les.dataset.lesson) + 1}` : num.dataset.base; }
     const cur = $(".steps a[aria-current='page']");
-    if (!cur) return;
+    if (!cur || !onPath) return;
     const all = [m + "/index"].concat(steps), at = all.indexOf(cur.closest("[data-step]").dataset.step);
     [[".pager-prev", at - 1], [".pager-next", at + 1]].forEach(([s, j]) => {
       const a = $(".pager " + s);

@@ -6,7 +6,7 @@
 
 People who move out of a bad apartment sometimes miss the light in the kitchen. They don’t want to move back.
 
-You might miss your singing voice, being strong, or how easily you used to cry. You might miss being seen as a mother, a son, or a butch. You might miss a name your grandmother gave you.
+{t: You might miss your singing voice, how easily you used to cry, or being seen as a mother or a butch.} {e: You might miss being strong, how rarely you used to cry, or being seen as somebody’s son.} You might miss a name your grandmother gave you.
 
 **Missing it isn’t evidence.** It means that part had some good in it.
 

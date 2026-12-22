@@ -1162,3 +1162,6 @@ html[data-rs-quiet=on] :is(.path,.admonition.story){box-shadow:none}
 .hero .audit-opt:has(input:checked){background:#FF8CC4}
 .door-list{padding-left:1.2em;max-width:68ch}.door-list li{margin:.5em 0}
 html[data-rs-quiet=on] .hero .audit-opt{box-shadow:none}
+html[data-path=t] .only-e,html[data-path=e] .only-t,html[data-path=t] li:has(>.only-e:only-child),html[data-path=e] li:has(>.only-t:only-child){display:none}
+.steps li[hidden],.lesson-cards li[hidden]{display:none}
+.off-path p{margin:0 0 10px}

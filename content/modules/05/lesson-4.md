@@ -59,6 +59,6 @@ If you use Trans Lifeline, you don’t have to be in crisis. It’s peer support
     - You may already be further along than you think.
     - You can help without being an expert.
 
-Sooner or later someone will ask you how you did it. You don’t need to have it together. You could tell them which clinic was kind, lend them a binder that’s in good shape, or sit with them while they fill out the form.
+Sooner or later someone will ask you how you did it. You don’t need to have it together. You could tell them which clinic was kind, pass on clothes you’ve outgrown, or sit with them while they fill out the form.
 
 You’re also allowed to say, “I don’t have it in me this month.”

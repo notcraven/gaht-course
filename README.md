@@ -24,7 +24,8 @@ Lives at https://gaht.creativemodecounseling.com/. `HIDE_FROM_SEARCH` keeps it o
 - `[[ref:1]]` links to entry 1 in `references.yml`.
 - Never rename the `sn-` storage keys: people's saved answers depend on them.
 
-- `order:` in `module.yml` sets the lesson order for a path. `content/pages/doors.yml` holds the two shareable pages, `testosterone.html` and `estrogen.html`.
+- `{t: ...}` and `{e: ...}` inside a sentence or bullet show only on that path. `<div class="only-t" markdown="1">` does the same for a whole block without the box.
+- `order:` in `module.yml` lists the lessons for a path, in order. Leave a lesson out to hide it on that path. `content/pages/doors.yml` holds the two shareable pages, `testosterone.html` and `estrogen.html`.
 - A check-in item can be `{path: t, text: ...}`. Add new items at the end of a group, so saved answers stay with the right question.
 
 ## Checks

@@ -6,8 +6,15 @@
 
 You’ve probably been asked about the pain. Doctors ask about it, forms ask about it, and relatives ask as if it were a test. Far fewer people ask what feels good.
 
+<div class="only-t" markdown="1">
 !!! story "Terrence, six months on testosterone"
     He held out his phone. It was a bathroom mirror photo of his own jaw. “Look at this. Look at this. I look like me. I actually look like me.” He could have talked about that jaw all day.
+</div>
+
+<div class="only-e" markdown="1">
+!!! story "Nadia, a year on estrogen"
+    She was trying on a thrift-store dress, and the zipper stuck halfway. She caught herself in the mirror and laughed out loud in the changing room. “It didn’t even fit,” she said. “I didn’t care. I looked like me, in a dress that didn’t fit me.”
+</div>
 
 **That’s gender euphoria: the feeling of something fitting.** Your face in a mirror. Your name in someone’s mouth. A sleeve that falls the way you hoped.
 
@@ -25,8 +32,15 @@ It isn’t always a grin. It might be:
 - a photo you don’t hate
 - feeling calm, and only later wondering why
 
+<div class="only-e" markdown="1">
 !!! story "Elise, on the day she started estrogen"
     She sat in the pharmacy parking lot for twenty minutes before she opened the bottle. Then she took the first pill with cold coffee and drove to work. Nothing about her had changed yet. It was the calmest afternoon she’d had in years.
+</div>
+
+<div class="only-t" markdown="1">
+!!! story "Jordan, on an ordinary Tuesday"
+    He walked past the glass doors at work and kept going. It was lunchtime before he realized he hadn’t checked his reflection. He’d checked it every single day for years.
+</div>
 
 **If you’ve been waiting for fireworks, you may have walked past a few of these.**
 

@@ -4,13 +4,17 @@
     - Clothes are one of the quickest ways to try something.
     - It can start with one item nobody else sees.
 
+<div class="only-t" markdown="1">
 !!! story "Skye, who hasn’t started hormones"
     He spent forty-five minutes learning to tie a half-Windsor from a video. In the mirror he recognized himself for the first time in months. “I wore a tie,” he told his therapist. “I know that sounds stupid.”
+</div>
 
+<div class="only-e" markdown="1">
 !!! story "Mara, in her fifties"
     She stood in the women’s section for ten minutes before she could touch anything. She bought a scarf, wore it to her car, and shook for twenty minutes. “It was just a scarf. But it was the first thing I ever bought that was mine.”
+</div>
 
-Neither of those was stupid. **Start as small as you like:** socks, a ring, a different deodorant, the shirt you only wear at home.
+That wasn’t stupid at all. **Start as small as you like:** socks, a ring, a different deodorant, the shirt you only wear at home.
 
 ## Your changing body
 

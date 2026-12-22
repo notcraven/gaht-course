@@ -21,16 +21,16 @@ lessons:
     pause: When you picture yourself bald or balding, what’s the first feeling, before you have time to correct it?
   - slug: lesson-4
     title: Face and body hair
-    summary: Beards that take their time, shadow that won’t leave, and getting through the day.
+    summary: Waiting for it to come in or go away, and getting through the day.
     pause: Which hair on your face or body do you feel something about? What’s the feeling?
   - slug: lesson-5
     title: Hair in public
-    summary: Haircuts, wigs, comments, and the hair your family and culture have feelings about.
+    summary: Haircuts, comments, and the hair your family and culture have feelings about.
     pause: Who gets to have an opinion about your hair? Who has one anyway?
-# Lesson order for each path. The files keep their names; the course renumbers them.
+# Lesson list for each path. A lesson left out of a path is hidden there; the course renumbers the rest.
 order:
-  t: [lesson-1, lesson-3, lesson-4, lesson-5, lesson-2]
-  e: [lesson-1, lesson-2, lesson-4, lesson-5, lesson-3]
+  t: [lesson-1, lesson-3, lesson-4, lesson-5]
+  e: [lesson-1, lesson-2, lesson-4, lesson-5]
 practice:
   title: What’s true about your hair?
   intro: Pick whatever fits lately. You can mark things that contradict each other. There’s no score, and you can change any answer later.
@@ -42,7 +42,7 @@ practice:
         - I’m grieving hair I lost, or never got to have
         - Thinning or balding feels like me
         - I feel two things about it at the same time
-        - I’m thinking about treatment, a wig, or a topper
+        - I’m thinking about treatment, or something to wear
         - I’m thinking about shaving it off
     - title: On my face and body
       items:

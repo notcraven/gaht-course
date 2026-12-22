@@ -1,7 +1,8 @@
-## Crying can change in either direction
+## Crying can change
 
 !!! keypoints "Key points"
-    - Tears may get harder to reach, or much easier.
+    - {t: Tears may get harder to reach.}
+    - {e: Tears may come much more easily.}
     - How much you cry doesn’t measure how much you care.
 
 Changes in crying are among the emotional shifts people mention most, and they can catch you off guard.
@@ -31,7 +32,7 @@ That can be a relief. It can also be embarrassing at work. **Tearing up easily d
     - You can want hormones and miss something they changed.
     - Missing the old way isn’t a sign that you made a mistake.
 
-Maybe a good cry used to reset your whole day, and now it won’t come. Maybe you were proud of never crying, and now you can’t stop. You might love the change. You might love it on Tuesday and hate it on Thursday.
+{t: Maybe a good cry used to reset your whole day, and now it won’t come.} {e: Maybe you were proud of never crying, and now you can’t stop.} You might love the change. You might love it on Tuesday and hate it on Thursday.
 
 **You can miss something and still not want to go back.** You don’t owe anyone a tidy feeling about it.
 

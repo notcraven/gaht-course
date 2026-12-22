@@ -5,7 +5,7 @@
   <p class="kicker">Module {{ m.number }} · Part {{ m.part.number }}: {{ m.part.title }}</p>
   <h1>{{ m.title }}</h1>
   <p class="lede">{{ m.subtitle }}</p>
-  <p class="meta">{{ data.time }} · {{ data.lessons|length }} short lessons · nothing is graded</p>
+  <p class="meta">{{ data.time }} · <span data-lesson-count>{{ data.lessons|length }}</span> short lessons · nothing is graded</p>
   <p class="meta">Times are estimates. Your place is saved, so take it in as many sittings as you need.</p>
   {% if updated %}<p class="meta">Last updated <time datetime="{{ updated.isoformat() }}">{{ updated_text }}</time></p>{% endif %}
 </header>

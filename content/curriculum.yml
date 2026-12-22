@@ -11,7 +11,7 @@ parts:
     blurb: Feelings that arrive differently, hair with a mind of its own, and the good parts.
     modules:
       - {number: 1, title: When Feelings Change Shape, subtitle: "Tears, anger, quiet, and volume", live: true}
-      - {number: 2, title: Hair, subtitle: "Beards, balding, shadow, and feeling two things about it", live: true}
+      - {number: 2, title: Hair, subtitle: "Losing it, growing it, waiting on it, and feeling two things about it", live: true}
       - {number: 3, title: Euphoria, subtitle: "Noticing it, trusting it, and keeping a record", live: true}
   - number: 2
     title: Everything Around You

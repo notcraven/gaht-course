@@ -16,7 +16,7 @@ Lots of people hear some form of “watch out, T will make you mean.”
 You may have heard that estrogen will mellow you out, or that it will make you “moody.” Either one can leave you unsure what to do when you’re plainly furious.
 </div>
 
-The story is simpler than the truth. When researchers followed about 900 trans people for three years, **how intense their anger was didn’t change**, and it didn’t go up with testosterone levels. [[ref:2]] Some smaller studies did find people quicker to get angry, or showing it more, on testosterone and on estrogen. [[ref:1]]
+The story is simpler than the truth. When researchers followed about 900 trans people for three years, **how intense their anger was didn’t change**. {t: It didn’t go up with testosterone levels, either.} [[ref:2]] Some smaller studies did find people quicker to get angry, or showing it more, after starting hormones. [[ref:1]]
 
 So anger may sit closer to the surface for a while, or come out more. **That’s different from becoming a dangerous person.**
 
@@ -40,9 +40,9 @@ So anger may sit closer to the surface for a while, or come out more. **That’s
     Her brother used her old name at dinner, again, and laughed it off. A year ago she’d have gone quiet. This time her face was hot and she was standing up before she’d decided to. “I wasn’t out of control,” she said later. “I was just done, and I could feel that I was done.”
 </div>
 
-People describe that thinner buffer on testosterone, on estrogen, and when a dose changes.
+A lot of people describe that thinner buffer, both early on and when a dose changes.
 
-It’s also worth asking what the anger is about. You may have spent years swallowing things. You may be safe enough now to be mad about them. The roommate may truly need to wash a dish. The brother may truly need to learn a name. **Hormones might explain the speed. They don’t cancel the reason.**
+It’s also worth asking what the anger is about. You may have spent years swallowing things. You may be safe enough now to be mad about them. {t: The roommate may truly need to wash a dish.} {e: The brother may truly need to learn a name.} **Hormones might explain the speed. They don’t cancel the reason.**
 
 ## Buy yourself a minute
 

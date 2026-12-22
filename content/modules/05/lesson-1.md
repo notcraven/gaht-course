@@ -4,8 +4,15 @@
     - A partner may be thrilled for you and miss something.
     - Their sadness doesn’t have to mean they’re against you.
 
+<div class="only-t" markdown="1">
 !!! story "Mia and Leo"
     Mia helped Leo find a doctor and drove him to his first shot. Nine months later she finally said it. “I miss his laugh. It’s deeper now. I know this is what he needs. But his laugh used to sound a certain way, and I don’t feel like I’m allowed to say that.”
+</div>
+
+<div class="only-e" markdown="1">
+!!! story "Joanna and Elise"
+    Joanna went with Elise to buy her first dress and told off a rude clerk. Months later she finally said it. “I miss how your face felt when you hadn’t shaved. I’d never ask for it back. I just didn’t know who I was allowed to tell.”
+</div>
 
 It can sting to hear that someone misses a thing you were glad to lose. You may hear, *I liked you better before.* Sometimes a person means that. Often they mean, *I noticed. I pay attention to you.*
 
@@ -27,7 +34,8 @@ Some things to try:
 - Tell them one good thing a week, and let them practice being happy about it.
 
 !!! script "You could say"
-    - “You can miss my old voice. I need you not to say it when I’m singing.”
+    - {t: “You can miss my old voice. I need you not to say it when I’m singing.”}
+    - {e: “You can miss my beard. I need you not to say it while I’m doing my makeup.”}
     - “I can hear that you’re sad. I can’t be the one who comforts you about this part.”
 
 ## Touch and sex

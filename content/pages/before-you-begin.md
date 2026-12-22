@@ -18,7 +18,7 @@ Plenty of trans people never take hormones. Some of this may still be useful, es
 
 ## How this course works
 
-- **Choose what you see.** Tell the course whether you’d like testosterone, estrogen, or everything. It changes the examples, the check-ins, and sometimes the lesson order. You can switch on any lesson.
+- **Choose what you see.** Tell the course whether you’d like testosterone, estrogen, or everything. If you pick one, the parts that are only about the other are hidden. You can switch on any lesson.
 - **Nothing is graded.** You’ll mark what’s true for you. There’s no score.
 - **Go in any order, and stop when you like.** Your place will keep.
 - **Nothing plays or moves by itself.**

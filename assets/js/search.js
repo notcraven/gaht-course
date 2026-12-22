@@ -42,7 +42,11 @@
     if (!words.length) { status.textContent = q.trim() ? "Type at least two letters." : ""; return; }
     const phrase = norm(q.trim());
     const results = [];
+    let path = "all";
+    try { path = JSON.parse(siStore.getItem("sn-path") || '"all"'); } catch (e) { /* search everything */ }
     index.forEach((e) => {
+      const at = e.u.match(/^modules\/(\d+)\/(lesson-\d+)/), o = at && ((window.BA_ORDER || {})[at[1]] || {})[path];
+      if (o && !o.includes(at[2])) return;      // a lesson this path leaves out
       const t = norm(e.t), x = norm(e.x);
       if (!words.every((w) => t.includes(w) || x.includes(w))) return;
       let score = 0;

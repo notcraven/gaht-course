@@ -40,7 +40,7 @@ LOGS = {
     "patterns": dict(title="My patterns", add="Add this note", intro="Add one now if something comes to mind, or come back later. Only the first box is needed.",
                      fields=[("a", "What I noticed", "snappy all morning, cried at an ad"), ("b", "When", "Tuesday, day before my shot"), ("c", "What else was going on", "bad sleep, work, family")]),
     "hair": dict(title="My hair plans", add="Add this plan", intro="Only the first box is needed. You can add more than one.",
-                 fields=[("a", "The moment", "wind and a wig, a cousin’s wedding"), ("b", "What I’ll bring or set up", "clips, a cap, an exit"), ("c", "What I’ll say", "")]),
+                 fields=[("a", "The moment", "a windy day, a cousin’s wedding"), ("b", "What I’ll bring or set up", "clips, a cap, an exit"), ("c", "What I’ll say", "")]),
     "joys": dict(title="My good moments", add="Add this moment", intro="Add one now, or whenever one turns up. Only the first box is needed.",
                  fields=[("a", "What happened", "the barista got my name right"), ("b", "How it felt, in any words", "taller, fizzy, quiet"), ("c", "What I’d like to remember", "")]),
     "people": dict(title="My words", add="Add these words", intro="Only the first box is needed. You can add more than one.",
@@ -78,6 +78,7 @@ def render(template, rel, **ctx):
 
 def evidence(text, root):
     """[[ref:n]] links to the Sources page."""
+    text = re.sub(r"\{([te]): (.+?)\}", r'<span class="only-\1">\2</span>', text)   # {t: only on testosterone} {e: only on estrogen}
     return re.sub(r"\s*\[\[ref:(\d+)\]\]", rf'<a class="ref" href="{root}sources.html#ref-\1" aria-label="Source \1">[\1]</a>', text)
 
 
@@ -155,7 +156,7 @@ def build():
         m["order"] = d.get("order", {})
         slugs = sorted(les["slug"] for les in d["lessons"])
         for p, o in m["order"].items():
-            assert sorted(o) == slugs, f"Module {m['number']}: order for path {p} must list every lesson once"
+            assert len(set(o)) == len(o) and set(o) <= set(slugs), f"Module {m['number']}: order for path {p} lists a lesson twice or one that doesn't exist"   # a lesson left out is hidden on that path
         m["titles"] = {f"{m['slug']}/{s['slug']}": (f"Lesson {m['number']}.{s['n']}: " if s["kind"] == "lesson" else "") + s["title"] for s in steps[1:]}
     live = [m for m in modules if m.get("live")]
     ready = [m["number"] for m in live]
