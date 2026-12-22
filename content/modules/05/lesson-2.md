@@ -4,7 +4,7 @@
     - Family can love you and still get it wrong.
     - You can be grateful for the effort and hurt by the result.
 
-“I’ll always love you” is easy to say to an idea. Then your voice drops, or you come to dinner in a dress, and it gets real for them.
+“I’ll always love you” is easy to say to an idea. {t: Then your voice drops, and it gets real for them.} {e: Then you come to dinner in a dress, and it gets real for them.}
 
 You may end up caught in the middle, thankful that they’re trying and worn out by how it’s going. **You don’t have to pick one.**
 

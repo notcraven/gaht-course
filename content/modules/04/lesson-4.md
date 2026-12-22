@@ -23,7 +23,7 @@ People describe being ashamed of how much it bothers them, as if needing hormone
 What can help:
 
 - Tell one person what’s happening, so you aren’t hiding it.
-- Change what you can: clothes, mirrors, plans, period underwear in a color you like.
+- Change what you can: clothes, mirrors, plans, underwear in a color you like.
 - If there’s a date it ends, put it somewhere you can see.
 - If there isn’t, plan one week at a time.
 
