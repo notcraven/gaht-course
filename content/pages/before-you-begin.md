@@ -1,10 +1,10 @@
 ## Why I made this
 
-I’m transgender. I’m also autistic, and I trained as a counselor. I made a course called [Beyond Acceptance](https://gender.creativemodecounseling.com/) to teach therapists how to work with us. It covers hormones, feelings, and hair, and all of it talks *about* you to somebody else.
+I’m transgender. I’m also autistic, and I trained as a counselor. I made a course called [Beyond Acceptance](https://gender.creativemodecounseling.com/) to teach therapists how to work with us. It covers hormones, feelings, and relationships, and all of it talks *about* you to somebody else.
 
 This one talks to you.
 
-Most of what we’re handed before starting hormones is a chart: this change, that many months. Charts are useful. They don’t tell you what to do when you can’t cry at a funeral, or when a birthday cake undoes you in the checkout line. They rarely mention that you might look at your thinning hair, see yourself at last, and grin.
+Most of what we’re handed before starting hormones is a chart: this change, that many months. Charts are useful. They don’t tell you what to do when you can’t cry at a funeral, or when a birthday cake undoes you in the checkout line. They rarely mention that you might catch your reflection, see yourself at last, and grin.
 
 I can’t tell you how it will go for you. I can tell you what people often describe, and what might help on a hard Tuesday.
 
