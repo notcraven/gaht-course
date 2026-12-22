@@ -21,6 +21,7 @@ SKIP_CLASSES = {"lesson-end", "meta", "lc-min", "lc-n", "refs-list"}  # refs-lis
 
 # How certain strings should sound. Changing this list regenerates the affected audio.
 SAY = [
+    (r"\s*\[\d+\]", ""),                                   # citation numbers are for the eye only
     (r"LGBTQIA2S\+", "L-G-B-T-Q-I-eigh 2 S plus"),
     (r"LGBTQIA\+", "L-G-B-T-Q-I-eigh plus"),
     (r"LGBTQ\+", "L-G-B-T-Q plus"),
@@ -138,6 +139,43 @@ def _skipped(el):
     return False
 
 
+PATH_ONLY = {"only-t", "only-e"}
+
+
+def _path_only(node):
+    return getattr(node, "get", None) is not None and bool(PATH_ONLY & set(node.get("class") or []))
+
+
+def _units(soup, el):
+    """The pieces of a block that get their own audio. Usually the whole block. A block that mixes
+    in text for one path only ({t: } or {e: }) is split around it, so the recording never reads
+    aloud a sentence the reader's path hides."""
+    if not el.select(".only-t, .only-e"):
+        return [el]
+    units, run = [], []
+
+    def close():
+        if any(re.search(r"\w", str(n.get_text() if hasattr(n, "get_text") else n)) for n in run):
+            wrap = soup.new_tag("span")
+            run[0].insert_before(wrap)
+            for n in run:
+                wrap.append(n.extract())
+            units.append(wrap)
+        run.clear()
+
+    for child in list(el.children):
+        if _path_only(child):
+            close()
+            units.append(child)
+        elif hasattr(child, "select") and child.select(".only-t, .only-e"):
+            close()
+            units.extend(_units(soup, child))
+        else:
+            run.append(child)
+    close()
+    return units
+
+
 def annotate(html, region_selector):
     """Tag blocks inside every region matching region_selector. Returns (html, {id: spoken_text})."""
     soup = BeautifulSoup(html, "html.parser")
@@ -148,10 +186,11 @@ def annotate(html, region_selector):
                 continue
             if any(_is_block(a) for a in el.parents if a is not region and region in a.parents):
                 continue                       # an outer block already reads this text
-            spoken = speakable(el.get_text(" "))
-            if not spoken:
-                continue
-            aid = audio_id(spoken)
-            el["data-tts"] = aid
-            needed[aid] = spoken
+            for unit in _units(soup, el):
+                spoken = speakable(unit.get_text(" "))
+                if not spoken:
+                    continue
+                aid = audio_id(spoken)
+                unit["data-tts"] = aid
+                needed[aid] = spoken
     return str(soup), needed

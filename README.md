@@ -34,3 +34,7 @@ Lives at https://gaht.creativemodecounseling.com/. `HIDE_FROM_SEARCH` keeps it o
 Recheck the phone numbers and hours on the support page before launch.
 
 © 2026 Cort Craven. All rights reserved.
+
+## Narration
+
+`.github/workflows/narration.yml` records any paragraph that has no audio yet (Kokoro, Heart voice) after each content change, commits the files to `assets/audio`, and the site republishes itself. Only new or edited text is recorded. Text inside `{t: }` or `{e: }` gets its own clip, so a recording never reads a sentence the reader's path hides. Until a clip exists, the reader's device voice reads that paragraph.

@@ -7,7 +7,7 @@ This course is built for people who find long text, busy pages, or surprise move
 - **Reading settings.** Text size, line spacing, line width, and focus mode, which dims everything except the paragraph you’re reading.
 - **Light and dark mode.** Use the sun and moon button at the top of every page.
 - **Keyboard access.** Every control works with a keyboard.
-- **Listen.** Your device’s built-in voice can read each section aloud. It only starts when you press the button.
+- **Listen.** A recorded voice can read each section aloud. Your device’s built-in voice fills in for anything not recorded yet. It only starts when you press the button.
 - **No time limits.** Nothing expires, and nothing is scored.
 
 ## Known limitations
