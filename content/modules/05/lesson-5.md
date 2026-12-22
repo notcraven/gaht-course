@@ -22,7 +22,7 @@ Things can move from one to another. **Once something’s out, it’s hard to pu
 
 !!! script "When they get it wrong"
     - “He.”
-    - “It’s ______ now.”
+    - “It’s &#95;&#95;&#95;&#95;&#95;&#95; now.”
     - “Try that again?”
 
 !!! script "When they apologize for five minutes"

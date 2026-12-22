@@ -21,6 +21,7 @@ SKIP_CLASSES = {"lesson-end", "meta", "lc-min", "lc-n", "refs-list"}  # refs-lis
 
 # How certain strings should sound. Changing this list regenerates the affected audio.
 SAY = [
+    (r"_{3,}", "blank"),                                      # fill-in blanks
     (r"\s*\[\d+\]", ""),                                   # citation numbers are for the eye only
     (r"LGBTQIA2S\+", "L-G-B-T-Q-I-eigh 2 S plus"),
     (r"LGBTQIA\+", "L-G-B-T-Q-I-eigh plus"),

@@ -37,7 +37,7 @@ Children often take this more easily than adults do. They may ask the same thing
 
 !!! script "You could say"
     - “My body is changing so it feels more like me. I’m still your parent. I still do bedtime.”
-    - “You can call me ______. We can pick together.”
+    - “You can call me &#95;&#95;&#95;&#95;&#95;&#95;. We can pick together.”
     - “It’s okay to miss how I looked. You can tell me.”
 
 Teenagers may be embarrassed, because they’re teenagers. Ask what they want their friends to know, and let them have feelings that aren’t about supporting you.

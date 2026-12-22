@@ -60,8 +60,8 @@ Note only what you’d want to remember.
 A lot of trans people keep quiet about hard feelings because they’re afraid their care will be questioned. That fear comes from somewhere. If it helps, say the second half out loud too.
 
 !!! script "To a prescriber"
-    - “My mood has been different since about ______. It’s worse around ______. I’d like to look at my dose or timing. I want to stay on hormones.”
-    - “I’ve been low most days for about ______ weeks. I’d like help with that, and I’d like to keep my care going while we work on it.”
+    - “My mood has been different since about &#95;&#95;&#95;&#95;&#95;&#95;. It’s worse around &#95;&#95;&#95;&#95;&#95;&#95;. I’d like to look at my dose or timing. I want to stay on hormones.”
+    - “I’ve been low most days for about &#95;&#95;&#95;&#95;&#95;&#95; weeks. I’d like help with that, and I’d like to keep my care going while we work on it.”
 
 !!! script "To a therapist"
     - “My feelings work differently since I started hormones, and I’m learning them. Can we spend time on that?”

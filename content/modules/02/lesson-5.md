@@ -12,7 +12,7 @@ Walking into the “wrong” shop can feel like a test. A few things that help:
 - Ask for the first or last appointment if an audience makes it worse.
 
 !!! script "A message you could send"
-    “Hi, I’m looking for a haircut. I’m trans and I’d like a cut that reads as ______. Is there someone there who’d enjoy doing that?”
+    “Hi, I’m looking for a haircut. I’m trans and I’d like a cut that reads as &#95;&#95;&#95;&#95;&#95;&#95;. Is there someone there who’d enjoy doing that?”
 
 !!! script "In the chair"
     - {t: “Please don’t soften it. I want it short and square.”}

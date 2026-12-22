@@ -30,7 +30,7 @@ If you’re thinking about it:
 - Decide what you won’t discuss.
 
 !!! script "An email you could adapt"
-    “Hi all. Starting Monday I’ll be going by ______, and my pronouns are ______. My work and my terrible coffee aren’t changing. If you slip up, just correct yourself and keep going. I’d rather not take questions about it at work. Thanks for having my back.”
+    “Hi all. Starting Monday I’ll be going by &#95;&#95;&#95;&#95;&#95;&#95;, and my pronouns are &#95;&#95;&#95;&#95;&#95;&#95;. My work and my terrible coffee aren’t changing. If you slip up, just correct yourself and keep going. I’d rather not take questions about it at work. Thanks for having my back.”
 
 If you can’t come out where you are, you’re not less real for eight hours a day. Look for small things that are yours: a ring, a playlist, a friend to text at lunch.
 

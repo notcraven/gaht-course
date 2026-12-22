@@ -2,13 +2,13 @@ This course is about living with the changes. Questions about treatment belong w
 
 ## About feelings
 
-- My mood has changed since ______. Could my dose, timing, or method have anything to do with it?
+- My mood has changed since &#95;&#95;&#95;&#95;&#95;&#95;. Could my dose, timing, or method have anything to do with it?
 - Which mood changes should I call you about right away?
 - Is anything else I take likely to affect my mood?
 
 ## About hair
 
-- What could help with ______, and how likely is it to work for me?
+- What could help with &#95;&#95;&#95;&#95;&#95;&#95;, and how likely is it to work for me?
 - Could it slow or undo changes I want, or bring ones I don’t?
 - Could it affect my mood? What should I do if it does?
 - Could it bring back bleeding, or affect fertility or pregnancy?
