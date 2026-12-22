@@ -1,0 +1,73 @@
+time: About 35 to 50 minutes
+updated: 2026-12-22
+care: This module talks about family conflict, harassment, and people who aren’t safe. If someone is hurting or threatening you, start with Get support.
+goals:
+  - Leave room for other people’s feelings without being in charge of them.
+  - Decide who gets which parts of your story.
+  - Have a sentence or two ready for the moments you dread.
+  - Name at least one place, or person, where you can put your shoulders down.
+lessons:
+  - slug: lesson-1
+    title: Partners
+    summary: Missing his old laugh, loving the new one, and talking about bodies again.
+    pause: What’s something you’ve been hoping a partner, or a future partner, would ask you?
+  - slug: lesson-2
+    title: Family
+    summary: Trying isn’t the same as arriving, and you get to decide how long to wait at the door.
+    pause: What does “trying” look like when you can actually feel it?
+  - slug: lesson-3
+    title: Strangers
+    summary: Being read right, being read wrong, and what comes with each.
+    pause: When a stranger gets you right, where do you feel it?
+  - slug: lesson-4
+    title: Friends, work, and your people
+    summary: Who stays, who drifts, and where to find the ones who get it.
+    pause: Who do you spend the least energy around?
+  - slug: lesson-5
+    title: Finding the words
+    summary: Scripts for corrections, nosy questions, big gatherings, and leaving.
+    pause: What’s the question you’re most tired of?
+practice:
+  title: Who’s around you?
+  intro: Mark what fits right now. This is a picture of your life, and there’s no right one.
+  care: If any of this worries you, you don’t have to sort it out by yourself.
+  options: [True lately, Sometimes, Not for me, Not sure]
+  groups:
+    - title: People close to me
+      items:
+        - Someone uses my name without effort
+        - Someone is trying, and it shows
+        - Someone says they support me, and I don’t feel it
+        - I take care of other people’s feelings about my transition
+        - Someone close to me is grieving something, and we haven’t talked about it
+        - I’m afraid of someone in my life
+    - title: Out in the world
+      items:
+        - I plan my day around where I can use a restroom
+        - Strangers mostly get me right
+        - Strangers mostly get me wrong
+        - {path: t, text: "I notice people being warier of me"}
+        - {path: e, text: "I notice myself being warier of people"}
+    - title: Places to land
+      items:
+        - I know at least one other trans person I can talk to
+        - There’s somewhere I don’t have to explain myself
+        - I’m lonelier than I let on
+takeaways:
+  - Other people can have feelings about your changes. You aren’t in charge of fixing them.
+  - You can love someone and limit what they get to say to you.
+  - Privacy isn’t lying. You choose who knows what.
+  - If someone is hurting you, hormones, stress, and grief don’t excuse it.
+  - You don’t have to do this alone, and your people may not be the ones you started with.
+reflection:
+  intro: Answer all of these, one of them, or none.
+  questions:
+    - Who has surprised you, in a good way?
+    - What’s one thing you’d like to stop explaining?
+    - What do you want the people who love you to know about right now?
+closing: |
+  That’s the last module. You don’t have to feel settled. Most people are still unpacking.
+
+  Everything you marked and wrote is in [My notes](../../my-notes.html), to keep, share, or erase. Come back to any part of this whenever something shifts.
+
+  I’m glad you’re here.

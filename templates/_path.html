@@ -1,0 +1,8 @@
+{% set labels = (("t", "I’m on testosterone"), ("e", "I’m on estrogen"), ("all", "Show me everything")) if front else (("t", "Testosterone"), ("e", "Estrogen"), ("all", "Everything")) %}
+<fieldset class="path-pick" data-path-pick hidden>
+  <legend>{{ "Where would you like to start?" if front else "Show me" }}</legend>
+  <div class="audit-opts">
+    {% for v, l in labels %}<label class="audit-opt"><input type="radio" name="path" value="{{ v }}"{% if v == "all" %} checked{% endif %}> <span>{{ l }}</span></label>
+    {% endfor %}
+  </div>
+</fieldset>

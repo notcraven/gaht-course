@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}My notes · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading" data-mymap>
+  <header class="page-head">
+    <h1>My notes</h1>
+    <p class="lede">Everything you’ve marked and written, in one place. Keep it for yourself, or bring it to someone you trust.</p>
+  </header>
+  <div data-mymap-out><p>Nothing here yet. Mark what’s been true for you in <a href="modules/01/practice.html">Module 1</a> or <a href="modules/02/practice.html">Module 2</a>, or write a note at the end of any lesson.</p></div>
+  <div class="rq-tools" data-mymap-tools hidden>
+    <button type="button" class="btn btn-small" data-mymap-copy>Copy my notes</button>
+    <button type="button" class="btn btn-small btn-ghost" data-mymap-clear>Clear my notes</button>
+    <p class="rq-status" aria-live="polite" data-mymap-status></p>
+  </div>
+  <h2>Privacy on this device</h2>
+  <p>Anyone who uses this browser can open this page.</p>
+  {% include "_private.html" %}
+</main>
+{% endblock %}

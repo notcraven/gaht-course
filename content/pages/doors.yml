@@ -1,0 +1,29 @@
+# The two shareable links. Each opens the course with that path already chosen.
+- slug: testosterone
+  path: t
+  kicker: For trans men, transmasculine, and nonbinary adults
+  title: Settling In on testosterone
+  lede: Maybe your anger gets there faster, your tears went missing, or your hairline has plans of its own. This is a self-paced course for getting used to it, and for enjoying the parts you’ve been waiting for.
+  description: A self-paced course for trans men (FTM), transmasculine, and nonbinary adults on testosterone, about how feelings and bodies change.
+  heading: What you’ll find on testosterone
+  list:
+    - Testosterone and anger, and why the rumors aren’t the whole story
+    - Why crying can get harder, and other ways to let a feeling out
+    - Beards that take their time, and hairlines that don’t
+    - Euphoria over things nobody warned you you’d love
+    - Grief, family, strangers, and what to say to them
+  note: You may have been told you’re “FTM.” Use it, skip it, or swap in your own word. Any dose is welcome here.
+- slug: estrogen
+  path: e
+  kicker: For trans women, transfeminine, and nonbinary adults
+  title: Settling In on estrogen
+  lede: Maybe a birthday cake made you cry in the checkout line, or you’re learning what to do about a hairline you had before you started. This is a self-paced course for getting used to it, and for enjoying the parts you’ve been waiting for.
+  description: A self-paced course for trans women (MTF), transfeminine, and nonbinary adults on estrogen, about how feelings and bodies change.
+  heading: What you’ll find on estrogen
+  list:
+    - Why feelings can get bigger, and what helps when they’re a lot
+    - Hair you lost before you started, and hair you can have this week
+    - Shadow, shaving, and getting through the evening
+    - Euphoria, including the small kind
+    - Grief, family, strangers, and what to say to them
+  note: You may have been told you’re “MTF.” Use it, skip it, or swap in your own word. Any dose is welcome here.

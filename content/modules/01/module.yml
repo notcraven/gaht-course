@@ -1,0 +1,77 @@
+time: About 30 to 45 minutes
+updated: 2026-12-22
+care: This module talks about anger, numbness, and grief. The last lesson explains when to reach out to someone. You can stop at any point, and your place will keep.
+goals:
+  - Describe one way your feelings arrive differently now, or say that nothing has changed.
+  - Let go of a warning or two about hormones and temper.
+  - Choose one or two things to try when a feeling comes fast, comes big, or won’t come out.
+  - Know which changes are worth a call to a prescriber, a therapist, or a crisis line.
+lessons:
+  - slug: lesson-1
+    title: A change in volume
+    summary: Louder, quieter, faster, or the same. What people describe, and room for your version.
+    pause: If your feelings had a volume knob, where was it a year ago, and where is it now? “Same place” counts.
+  - slug: lesson-2
+    title: Tears
+    summary: When crying goes missing, when it shows up in the checkout line, and what else can carry a feeling out.
+    pause: What did crying do for you before, if anything? What does that job now?
+  - slug: lesson-3
+    title: Anger
+    summary: The warnings people get, the truth about them, and how to buy yourself a minute.
+    pause: Where does anger show up first in your body? A guess is fine.
+  - slug: lesson-4
+    title: Quiet, numb, or far away
+    summary: Calm, dampened, and shut down can look alike from the outside. Here’s how to tell them apart.
+    pause: When things go quiet inside, does it feel more like rest, more like distance, or something else?
+  - slug: lesson-5
+    title: Hormones, life, or something else?
+    summary: A light way to track patterns, when to reach out, and words you can use.
+    pause: Is there one change you’d like your prescriber or therapist to know about?
+# Lesson order for each path. The files keep their names; the course renumbers them.
+order:
+  t: [lesson-1, lesson-3, lesson-2, lesson-4, lesson-5]
+  e: [lesson-1, lesson-2, lesson-3, lesson-4, lesson-5]
+practice:
+  title: What’s been true for you?
+  intro: Pick whatever fits the last month or so. There’s no score, and no pattern means you’re doing this right or wrong. You can change any answer later.
+  care: If an answer worries you, you don’t have to work it out alone.
+  options: [True lately, Sometimes, Not for me, Not sure]
+  groups:
+    - title: How feelings arrive
+      items:
+        - Feelings reach me faster than they used to
+        - Feelings are bigger or fuller than they used to be
+        - Feelings are quieter or smaller than they used to be
+        - I feel things in my body more clearly
+        - Nothing much has changed
+        - {path: t, text: Good feelings seem smaller, and I still have them}
+        - {path: e, text: Feelings show up in my body before I know what they are}
+    - title: Tears and anger
+      items:
+        - I want to cry and can’t
+        - I tear up at things that never got to me before
+        - Irritation goes from zero to loud very quickly
+        - I miss the way I used to let feelings out
+        - The way I let feelings out now suits me better
+        - {path: t, text: I worry about being seen as an angry man}
+        - {path: e, text: I worry that people will call me too emotional}
+    - title: What it’s like to live with
+      items:
+        - I like at least one of these changes
+        - I’ve worried that a change means something is wrong with me
+        - I’ve told someone what’s different
+        - I have at least one thing that helps when a feeling is too much
+takeaways:
+  - Feelings can get louder, quieter, faster, or slower on hormones. They can also stay the same.
+  - Your version counts, even when it doesn’t match anyone else’s.
+  - Crying is one way to let a feeling out. There are others, and you can learn them.
+  - A hormone change can explain how a feeling arrives. The feeling may still have a real reason behind it.
+  - Low or empty most of the day, nearly every day, for two weeks is worth a call. Thoughts of suicide are worth reaching out about today.
+reflection:
+  intro: Answer all of these, one of them, or none.
+  questions:
+    - What has changed in how you feel things, and which part do you like?
+    - Is there an old way of coping that doesn’t work as well now? What have you tried in its place?
+    - What would you want someone close to you to understand about this?
+closing: |
+  You can copy what you marked and wrote from [My notes](../../my-notes.html), and bring it to a therapist, a prescriber, or a friend. You can also keep it to yourself.

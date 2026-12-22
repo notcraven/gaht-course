@@ -1,0 +1,62 @@
+time: About 25 to 40 minutes
+updated: 2026-12-22
+goals:
+  - Spot euphoria when it’s small, quiet, or gone in a second.
+  - Let a good moment last a little longer.
+  - Handle the fear, guilt, or silence that sometimes shows up with it.
+  - Start a record you can read on a bad day.
+lessons:
+  - slug: lesson-1
+    title: What euphoria can feel like
+    summary: Fireworks, a deep breath, or simply not hating a photo.
+    pause: When did something about you last feel right, even for a second?
+  - slug: lesson-2
+    title: Where to look for it
+    summary: Bodies, clothes, names, voices, and the places you’d never think to check.
+    pause: What’s a small thing you’d try if nobody would ever comment on it?
+  - slug: lesson-3
+    title: When joy feels risky
+    summary: Waiting for it to be taken away, feeling guilty, or not feeling it at all.
+    pause: What do you tend to do right after something good happens?
+  - slug: lesson-4
+    title: Keeping a record
+    summary: Something to read on the days you can’t remember any of it.
+    pause: Who would be glad to hear about your next good moment?
+practice:
+  title: What’s felt right?
+  intro: Mark what fits, from any point in your life. Leaving most of this blank is fine. Nobody has to earn being trans by being joyful about it.
+  options: ["Yes", A little, Not for me, Not sure]
+  groups:
+    - title: Things that have felt right
+      items:
+        - Hearing my name
+        - Something I wore
+        - A haircut, or no hair at all
+        - A photo I didn’t want to delete
+        - My voice, even once
+        - A stranger getting it right
+        - Moving my body, such as dancing, lifting, or swimming
+        - Being with other trans people
+        - Being a character in a game who looks like me
+        - {path: t, text: A change on testosterone I’d waited for}
+        - {path: e, text: A change on estrogen I’d waited for}
+    - title: What happens next
+      items:
+        - I wait for it to go wrong
+        - I feel guilty about it
+        - I want to tell someone and don’t
+        - I play it down
+        - I let myself have it
+takeaways:
+  - Euphoria can be loud or so quiet you almost miss it. Relief counts.
+  - It doesn’t have to last to be true.
+  - You don’t need euphoria, or dysphoria, to be trans.
+  - Good moments are easy to forget. Write some down.
+reflection:
+  intro: Answer all of these, one of them, or none.
+  questions:
+    - What moment from this module do you want to remember a year from now?
+    - Is there someone who’s allowed to be happy with you? What would you tell them?
+    - What’s one good thing you could make a little more room for this week?
+closing: |
+  Next is [Mixed Feelings](../04/index.html). Joy and grief like to travel together, so if today went well, you’re allowed to stop here and enjoy it.

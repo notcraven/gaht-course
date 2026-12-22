@@ -1,0 +1,74 @@
+time: About 25 to 40 minutes
+updated: 2026-12-22
+care: This module talks about losing hair, hair you never wanted, and being misread by strangers. It also talks about joy. Skip any lesson that isn’t for today.
+goals:
+  - Say what your hair means to you right now, even if it’s two things at once.
+  - Make room for grief, joy, or boredom about it.
+  - Know where to take questions about treatment.
+  - Have a plan for one hard hair moment in public.
+lessons:
+  - slug: lesson-1
+    title: Why hair hits so hard
+    summary: It’s on the front of your head, everyone has an opinion, and it can carry years of history.
+    pause: What’s your earliest memory of wanting different hair?
+  - slug: lesson-2
+    title: If you were losing hair before estrogen
+    summary: Grieving hair you never got to have, hair you can have this week, and going without.
+    pause: If your hair could be any way at all tomorrow morning, what would it be? What’s one piece of that you could have sooner?
+  - slug: lesson-3
+    title: If you’re losing hair on testosterone
+    summary: The cruel joke, the big grin, and the clippers.
+    pause: When you picture yourself bald or balding, what’s the first feeling, before you have time to correct it?
+  - slug: lesson-4
+    title: Face and body hair
+    summary: Beards that take their time, shadow that won’t leave, and getting through the day.
+    pause: Which hair on your face or body do you feel something about? What’s the feeling?
+  - slug: lesson-5
+    title: Hair in public
+    summary: Haircuts, wigs, comments, and the hair your family and culture have feelings about.
+    pause: Who gets to have an opinion about your hair? Who has one anyway?
+# Lesson order for each path. The files keep their names; the course renumbers them.
+order:
+  t: [lesson-1, lesson-3, lesson-4, lesson-5, lesson-2]
+  e: [lesson-1, lesson-2, lesson-4, lesson-5, lesson-3]
+practice:
+  title: What’s true about your hair?
+  intro: Pick whatever fits lately. You can mark things that contradict each other. There’s no score, and you can change any answer later.
+  options: [True lately, Sometimes, Not for me, Not sure]
+  groups:
+    - title: On my head
+      items:
+        - I like what I see
+        - I’m grieving hair I lost, or never got to have
+        - Thinning or balding feels like me
+        - I feel two things about it at the same time
+        - I’m thinking about treatment, a wig, or a topper
+        - I’m thinking about shaving it off
+    - title: On my face and body
+      items:
+        - I want more than I have
+        - I want less than I have
+        - I’m tired of thinking about it
+        - Something small about it has made me happy
+        - {path: t, text: I check for new hairs more than I’d admit}
+        - {path: e, text: Shadow decides how late I stay out}
+    - title: Around other people
+      items:
+        - I’ve skipped something I wanted to do because of my hair
+        - I have someone who can cut my hair without making it weird
+        - My family or culture has strong feelings about my hair
+        - I have a sentence ready for comments
+takeaways:
+  - Caring about your hair isn’t shallow. You’re allowed to grieve it, enjoy it, or be sick of it.
+  - Some people hate losing hair, some are thrilled, and some are both before lunch.
+  - Waiting for hair, or waiting for it to leave, is hard. You can plan for the hard part of the day.
+  - Treatment questions belong with a prescriber or dermatologist. You can bring your own list.
+  - What you do about your hair doesn’t decide how trans you are.
+reflection:
+  intro: Answer all of these, one of them, or none.
+  questions:
+    - What would you like hair to stop deciding for you?
+    - Has any part of your hair, or lack of it, made you feel like yourself? What did you see?
+    - Is there one step you’d like to take next, including doing nothing on purpose?
+closing: |
+  If you want to talk treatment with someone, [Ask your prescriber](../../ask.html) has questions to take along. If you only wanted to feel less odd about standing at the mirror this long, that counts too.

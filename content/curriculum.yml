@@ -1,0 +1,21 @@
+# Course map. "live: true" once a module folder is built.
+# Scope rule: if a sentence would help someone choose, start, stop, or adjust a treatment, it doesn't belong here.
+site:
+  title: Settling In
+  subtitle: Living with changing feelings and a changing body, for trans and nonbinary adults
+  author: Cort Craven
+  year: 2026
+parts:
+  - number: 1
+    title: You
+    blurb: Feelings that arrive differently, hair with a mind of its own, and the good parts.
+    modules:
+      - {number: 1, title: When Feelings Change Shape, subtitle: "Tears, anger, quiet, and volume", live: true}
+      - {number: 2, title: Hair, subtitle: "Beards, balding, shadow, and feeling two things about it", live: true}
+      - {number: 3, title: Euphoria, subtitle: "Noticing it, trusting it, and keeping a record", live: true}
+  - number: 2
+    title: Everything Around You
+    blurb: Mixed feelings, and the people who are adjusting too.
+    modules:
+      - {number: 4, title: Mixed Feelings, subtitle: "Grief, lost time, and missing something you wanted gone", live: true}
+      - {number: 5, title: Other People, subtitle: "Partners, family, and strangers", live: true}

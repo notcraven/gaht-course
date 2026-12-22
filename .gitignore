@@ -1,0 +1,11 @@
+_site/
+__pycache__/
+.DS_Store
+source/
+.narration-remaining
+
+# working notes, kept out of the public repo
+PROJECT-GUIDE.md
+CLAUDE.md
+TEXT-LOG.md
+build.log

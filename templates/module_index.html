@@ -1,0 +1,51 @@
+{% extends "module_base.html" %}
+{% block title %}Module {{ m.number }}: {{ m.title }} · {{ site.title }}{% endblock %}
+{% block main %}
+<header class="page-head" data-listen-read>
+  <p class="kicker">Module {{ m.number }} · Part {{ m.part.number }}: {{ m.part.title }}</p>
+  <h1>{{ m.title }}</h1>
+  <p class="lede">{{ m.subtitle }}</p>
+  <p class="meta">{{ data.time }} · {{ data.lessons|length }} short lessons · nothing is graded</p>
+  <p class="meta">Times are estimates. Your place is saved, so take it in as many sittings as you need.</p>
+  {% if updated %}<p class="meta">Last updated <time datetime="{{ updated.isoformat() }}">{{ updated_text }}</time></p>{% endif %}
+</header>
+
+{% include "_path.html" %}
+<div class="listen-row">
+{% include "_listen.html" %}
+</div>
+
+{% if data.care %}<div class="admonition caution support-box" role="group" aria-label="Before you start" data-listen-read><p class="admonition-title">Before you start</p><p>{{ data.care }}</p><p><a class="btn btn-small" href="{{ root }}support.html">Get support</a></p></div>{% endif %}
+<div class="ov-grid">
+  <section class="card objectives" aria-labelledby="obj-h" data-listen-read>
+    <h2 id="obj-h">What this module is for</h2>
+    <p>By the end, you might be able to:</p>
+    <ol>
+      {% for o in data.goals %}<li>{{ o }}</li>{% endfor %}
+    </ol>
+  </section>
+  <section class="card progress-card" aria-labelledby="prog-h">
+    <h2 id="prog-h">Your progress</h2>
+    <p class="prog-num"><span data-progress-text="{{ mkey }}">0 of {{ steps|length - 1 }}</span> steps complete</p>
+    <div class="mod-prog big" data-progress="{{ mkey }}" aria-hidden="true"><span></span></div>
+    <p><a class="btn btn-primary" href="{{ steps[1].slug }}.html" data-resume-module="{{ mkey }}">Begin with lesson {{ m.number }}.1</a></p>
+    <p class="pp-link"><a href="{{ root }}progress.html">Save or restore your progress</a></p>
+  </section>
+</div>
+
+
+<section aria-labelledby="les-h" data-listen-read>
+  <h2 id="les-h">Lessons</h2>
+  <ol class="lesson-cards">
+    {% for les in data.lessons %}
+    <li data-step="{{ mkey }}/{{ les.slug }}">
+      <a href="{{ les.slug }}.html">
+        <span class="lc-n">{{ m.number }}.{{ les.n }}</span>
+        <span class="lc-body"><span class="lc-t">{{ les.title }}</span><span class="lc-prog">In progress</span><span class="lc-s">{{ les.summary }}</span></span>
+        <span class="lc-min">{{ les.minutes }} min</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endblock %}

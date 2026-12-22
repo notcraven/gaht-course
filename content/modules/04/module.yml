@@ -1,0 +1,66 @@
+time: About 30 to 45 minutes
+updated: 2026-12-22
+care: This module talks about grief, lost years, estrangement, death, and frightening news. Take it in small pieces, or skip it today. Your place will keep.
+goals:
+  - Give a name to something you’ve been missing.
+  - Let grief and joy sit in the same room.
+  - Hold a change of plan without turning it into a verdict on who you are.
+  - Choose one way to mark a loss, if you’d like to.
+lessons:
+  - slug: lesson-1
+    title: Grief nobody sends a card for
+    summary: Losses that don’t get a funeral, and why they still hurt.
+    pause: Is there something you’ve lost that nobody around you calls a loss?
+  - slug: lesson-2
+    title: Lost time and who you were
+    summary: The years, the old photos, and the kid who got you here.
+    pause: If you could sit next to yourself at some earlier age, which age would you pick?
+  - slug: lesson-3
+    title: Missing something you wanted gone
+    summary: You can be glad it’s changed and miss it anyway.
+    pause: What’s one thing you’d feel silly admitting you miss?
+  - slug: lesson-4
+    title: When the plan changes
+    summary: Waits, breaks, stopping, and doubt, without making any of it a verdict.
+    pause: If nobody would react at all, what would you say out loud about your plans?
+  - slug: lesson-5
+    title: Carrying it
+    summary: Going back and forth, marking what you’ve lost, and what to do with the news.
+    pause: What helps you put something heavy down for an hour?
+practice:
+  title: What are you carrying?
+  intro: Mark what’s true lately. You don’t have to do anything about it. Stop whenever you like.
+  care: If this stirs something up, you don’t have to sit with it alone.
+  options: [True lately, Sometimes, Not for me, Not sure]
+  groups:
+    - title: Things I miss or mourn
+      items:
+        - Years I didn’t get to be myself
+        - A person who’s still alive
+        - A person who died before they knew me
+        - Feeling safe without thinking about it
+        - A place, faith, or community I used to belong to
+        - Something about my old body, voice, or life
+        - A future I’d pictured
+        - Something my body won’t be able to do or become
+    - title: How it shows up
+      items:
+        - As anger
+        - As being tired or numb
+        - On holidays, birthdays, or good days
+        - As feeling I’m not allowed to complain
+        - I’m not grieving much, and that’s fine
+takeaways:
+  - You can grieve something and be glad about your life.
+  - Missing the old doesn’t mean you’ve made a mistake.
+  - A break, a new dose, or stopping doesn’t decide who you are.
+  - Grief comes and goes. You’re allowed to take time off from it.
+  - Thoughts of suicide are a reason to reach out today.
+reflection:
+  intro: Answer all of these, one of them, or none. Do something kind for yourself afterward.
+  questions:
+    - What would you like someone to say to you about what you’ve lost?
+    - Is there something from before that you want to bring with you?
+    - What’s true at the same time as the sad part?
+closing: |
+  That was a heavy one. Get some water, go outside, or play something silly before you go on. When you’re ready, [Other People](../05/index.html) is the last module.

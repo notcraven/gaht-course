@@ -1,0 +1,38 @@
+{% extends "module_base.html" %}
+{% block main %}
+<header class="page-head">
+  <p class="kicker">Module {{ m.number }} · Notice</p>
+  <h1>{{ data.practice.title }}</h1>
+  <p class="lede">{{ data.practice.intro }}</p>
+  {% if data.practice.care %}<p>{{ data.practice.care }} <a href="{{ root }}support.html">Support right now</a> has people you can text or call.</p>{% endif %}
+</header>
+<div class="sounds" data-sounds="{{ mkey }}" data-sounds-title="Module {{ m.number }}: {{ m.title }}">
+{% for g in data.practice.groups %}{% set gi = loop.index %}
+<section class="card" aria-labelledby="sg{{ gi }}">
+  <h2 id="sg{{ gi }}">{{ g.title }}</h2>
+  {% if g.lead %}<p class="audit-intro">{{ g.lead }}</p>{% endif %}
+  {% for raw in g['items'] %}{% set ii = loop.index %}{% set it = raw.text if raw is mapping else raw %}
+  <fieldset class="audit-item{% if raw is mapping %} path-only path-{{ raw.path }}{% endif %}">
+    <legend>{{ it }}</legend>
+    <div class="audit-opts">
+      {% for o in g.opts %}
+      <label class="audit-opt"><input type="radio" name="s{{ gi }}-{{ ii }}" value="{{ o.v }}" data-head="{{ o.head }}" data-text="{% if g.combine %}{{ it }}: {{ o.label|lower }}{% else %}{{ it }}{% endif %}"> <span>{{ o.label }}</span></label>
+      {% endfor %}
+    </div>
+  </fieldset>
+  {% endfor %}
+</section>
+{% endfor %}
+<section class="card sounds-sum" aria-labelledby="ss-h">
+  <h2 id="ss-h">What you marked</h2>
+  <div data-sounds-out><p>Nothing yet. What you mark will show up here as you go.</p></div>
+  <p class="muted">These also appear on <a href="{{ root }}my-notes.html">My notes</a>, where you can copy them.</p>
+  <button type="button" class="btn btn-small btn-ghost" data-sounds-clear>Clear these answers</button>
+  <p class="rq-status" aria-live="polite" data-sounds-status></p>
+</section>
+</div>
+<div class="complete-row">
+  <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/practice">Mark this step complete</button>
+  <p class="complete-msg" aria-live="polite"></p>
+</div>
+{% endblock %}

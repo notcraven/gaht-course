@@ -1,0 +1,10 @@
+<div class="tryit log" data-log="{{ k }}">
+<h3>{{ log.title }}</h3>
+<p>{{ log.intro }}</p>
+<form>
+{% for f,l,eg in log.fields %}<div class="log-f"><label for="log-{{ k }}-{{ f }}">{{ l }}{% if eg %} <span class="log-eg">Examples: {{ eg }}</span>{% endif %}</label><input type="text" id="log-{{ k }}-{{ f }}" data-f="{{ f }}" autocomplete="off"></div>
+{% endfor %}<button type="submit" class="btn btn-small">{{ log.add }}</button>
+</form>
+<p class="rq-status" aria-live="polite" data-log-status></p>
+<div data-log-saved hidden><h4>Saved so far</h4><ul class="log-list" data-log-list></ul></div>
+</div>

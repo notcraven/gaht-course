@@ -1,0 +1,50 @@
+{% extends "module_base.html" %}
+{% block main %}
+<header class="page-head">
+  <p class="kicker">Module {{ m.number }} · Wrap up</p>
+  <h1>Reflect and wrap up</h1>
+</header>
+<section class="card takeaways" aria-labelledby="tk-h">
+  <h2 id="tk-h">What to take with you</h2>
+  <ul>{% for t in data.takeaways %}<li>{{ t }}</li>{% endfor %}</ul>
+</section>
+<div class="reflect" data-reflect="{{ mkey }}">
+<section aria-labelledby="rf-h">
+  <h2 id="rf-h">Reflection</h2>
+  <p class="muted">{{ data.reflection.intro }}</p>
+  {% for rq in data.reflection.questions %}
+  <div class="rq">
+    <label for="rq{{ loop.index }}"><span class="rq-n">{{ loop.index }}</span> {{ rq }}</label>
+    <textarea id="rq{{ loop.index }}" rows="4" data-note="{{ loop.index }}" data-q="{{ rq }}"></textarea>
+  </div>
+  {% endfor %}
+</section>
+<section aria-labelledby="pw-h">
+  <h2 id="pw-h">Your notes from the lessons</h2>
+  <p class="muted">Anything you wrote under “Pause and notice” is here. You can still change it.</p>
+  {% for les in data.lessons %}
+  <div class="rq">
+    <label for="pq{{ loop.index }}">{{ les.pause }}</label>
+    <textarea id="pq{{ loop.index }}" rows="3" data-note="pause{{ loop.index }}" data-q="{{ les.pause }}"></textarea>
+  </div>
+  {% endfor %}
+  {% for q in data.practice.questions or [] %}
+  <div class="rq">
+    <label for="tq{{ loop.index }}">{{ data.practice.title }}: {{ q }}</label>
+    <textarea id="tq{{ loop.index }}" rows="3" data-note="try{{ loop.index }}" data-q="{{ q }}"></textarea>
+  </div>
+  {% endfor %}
+  <div class="rq-tools">
+    <button class="btn btn-small" type="button" data-notes-copy>Copy my notes</button>
+    <button class="btn btn-small btn-ghost" type="button" data-notes-download>Download as text</button>
+    <button class="btn btn-small btn-ghost" type="button" data-notes-clear>Clear notes</button>
+    <p class="rq-status" aria-live="polite"></p>
+  </div>
+</section>
+</div>
+<section class="closing prose" aria-label="Looking ahead">{{ closing_html | safe }}</section>
+<div class="complete-row">
+  <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/wrap-up">Mark wrap-up complete</button>
+  <p class="complete-msg" aria-live="polite"></p>
+</div>
+{% endblock %}
