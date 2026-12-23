@@ -58,3 +58,22 @@ It can help to give yourself some of that slack. Eat, sleep, and leave a little 
 
 !!! note "Low dose, microdose, or taking it slow"
     You may notice smaller changes, slower changes, the same changes, or none. Any of these can happen, and none of them says anything about how trans or nonbinary you are.
+
+## If you’re autistic or have ADHD
+
+!!! keypoints "Key points"
+    - A lot of trans people are autistic, have ADHD, or both.
+    - Feelings may show up late, all at once, or as a stomachache.
+
+In one large set of surveys, trans and gender-diverse adults were three to six times as likely as other people to say they’d been diagnosed as autistic. [[ref:7]] I’m one of them. If you are too, some advice about feelings may never have worked for you, and hormones can move whatever system you’d built.
+
+You might not know what you feel until Thursday. You might know there’s *something*, and have no idea what. You might feel everything at the same volume.
+
+A few things that can help:
+
+- **Start with the body.** “Hot, tight, buzzing” is a fine first draft.
+- **Give it a day or two.** “I’ll know later” is a real answer.
+- **Change one thing at a time** where you get a say, so you can tell what did what.
+- **Use whatever works:** a number, a color, a song, a character from a show.
+
+**You may be learning a new version of your feelings with an old map.** Go slowly, and write things down. You’ll see more of this through the course, wherever it’s useful.

@@ -18,7 +18,7 @@ This matters because other people may use hormones to wave you off. A bad day at
 
 Some people notice that mood shifts line up with something: the days before an injection, a missed dose, a short night, a certain person. Others find no pattern, which is useful to know too.
 
-Note only what you’d want to remember.
+Note only what you’d want to remember. If you forget to do things like this, tie it to something you already do, such as brushing your teeth. Skipped days don’t ruin it.
 
 [[log:patterns]]
 

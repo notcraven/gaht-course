@@ -12,6 +12,8 @@ Sometimes the change is less feeling, or feeling that seems further off. That ca
 | **Dampened** | Feelings show up smaller. You know you’re happy about something, and it’s a smaller happy. |
 | **Shut down** | Not much gets in. Things you love feel pointless or far away, and you might feel unreal or cut off from your body. |
 
+Shut down can also come from overload. If you’ve had too much noise, masking, or change, you may lose words or go blank for a while. Rest and less input usually bring you back. If rest doesn’t help, or it keeps happening, tell someone.
+
 A lot of trans people describe calm after starting hormones, sometimes within days, long before anything visible changes.
 
 ## Smaller joy is still joy

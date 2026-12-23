@@ -14,7 +14,7 @@ I can’t tell you how it will go for you. I can tell you what people often desc
 
 Adults, 18 and over, who are taking testosterone or estrogen or are about to start. Any dose, any gender, any reason. If you’ve paused or stopped, you’re welcome here too.
 
-Plenty of trans people never take hormones. Some of this may still be useful, especially Euphoria, Mixed Feelings, and Other People.
+Plenty of trans people never take hormones. Some of this may still be useful, especially Euphoria, Mixed Feelings, Other People, and Desire, Touch, and Dating.
 
 ## How this course works
 

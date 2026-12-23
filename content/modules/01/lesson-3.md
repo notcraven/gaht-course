@@ -42,6 +42,8 @@ So anger may sit closer to the surface for a while, or come out more. **That’s
 
 A lot of people describe that thinner buffer, both early on and when a dose changes.
 
+Sometimes the last straw is a sound, a light, a scratchy collar, or one change of plans too many. If you’re easily overloaded, what looks like anger may be your senses asking to leave. **Try quiet first,** and see how much of it goes.
+
 It’s also worth asking what the anger is about. You may have spent years swallowing things. You may be safe enough now to be mad about them. {t: The roommate may truly need to wash a dish.} {e: The brother may truly need to learn a name.} **Hormones might explain the speed. They don’t cancel the reason.**
 
 ## Buy yourself a minute

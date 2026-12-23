@@ -52,6 +52,19 @@ Each time, you get to choose:
 
 Afterward, undo a bit of it. Text someone who’ll use your name.
 
+## When every word is wrong
+
+!!! keypoints "Key points"
+    - If you’re nonbinary, strangers may never guess right.
+    - You can want to be seen and also want to get your coffee.
+
+“Sir” is wrong. “Ma’am” is wrong. The long pause while they look you over is its own kind of wrong. A change in your body may only trade one mistake for the other.
+
+!!! story "River, at the hardware store"
+    The clerk said “sir,” looked again, said “ma’am,” looked again, and said, “What can I find for you?” River still thinks about it. “He just kept going until he hit one that worked.”
+
+It can help to have one place, or one group chat, where nobody has to guess. It can also help to decide ahead of time which mistakes you’ll answer and which ones you’ll let go by. **Nobody has to guess you for you to be real.**
+
 ## Restrooms, travel, and staying safe
 
 !!! keypoints "Key points"

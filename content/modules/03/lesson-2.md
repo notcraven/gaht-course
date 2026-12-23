@@ -63,6 +63,7 @@ You can’t make strangers get it right. You can make a few chances:
 - **Games.** The character you always make. The name you gave them. How it feels when other players use the right words.
 - **Movement.** Lifting something heavy. Floating. Dancing in the kitchen.
 - **Sound.** Singing in a new range, or humming along with your own chest.
+- **Getting lost in something.** Four hours with your favorite subject, when you didn’t have a body at all.
 - **Work with your hands.** Being good at something and forgetting to be looked at.
 - **Old memories.** The Halloween costume you never wanted to take off.
 

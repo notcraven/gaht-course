@@ -10,3 +10,21 @@
 - id: 4
   text: "Centers for Disease Control and Prevention. (2024). Testosterone use and risk for pregnancy. *U.S. Selected Practice Recommendations for Contraceptive Use*."
   url: https://www.cdc.gov/contraception/hcp/usspr/testosterone-pregnancy-risk.html
+- id: 5
+  text: "Defreyne, J., et al. (2020). Sexual desire changes in transgender individuals upon initiation of hormone treatment: Results from the longitudinal European Network for the Investigation of Gender Incongruence. *Journal of Sexual Medicine, 17*, 812–825."
+  url: https://pubmed.ncbi.nlm.nih.gov/32008926/
+- id: 6
+  text: "Auer, M. K., Fuss, J., Höhne, N., Stalla, G. K., & Sievers, C. (2014). Transgender transitioning and change of self-reported sexual orientation. *PLOS ONE, 9*(10), e110016."
+  url: https://doi.org/10.1371/journal.pone.0110016
+- id: 7
+  text: "Warrier, V., et al. (2020). Elevated rates of autism, other neurodevelopmental and psychiatric diagnoses, and autistic traits in transgender and gender-diverse individuals. *Nature Communications, 11*, 3959."
+  url: https://doi.org/10.1038/s41467-020-17794-1
+- id: 8
+  text: "UCSF Gender Affirming Health Program. *Information on testosterone hormone therapy*."
+  url: https://transcare.ucsf.edu/article/information-testosterone-hormone-therapy
+- id: 9
+  text: "UCSF Gender Affirming Health Program. *Information on estrogen hormone therapy*."
+  url: https://transcare.ucsf.edu/article/information-estrogen-hormone-therapy
+- id: 10
+  text: "Fenway Health. *Binding* (2025 patient handout, PDF)."
+  url: https://fenwayhealth.org/wp-content/uploads/2026/05/Binding-2025.pdf

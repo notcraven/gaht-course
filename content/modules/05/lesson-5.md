@@ -31,6 +31,11 @@ Things can move from one to another. **Once something’s out, it’s hard to pu
 !!! script "When it keeps happening"
     - “I’ve told you a few times. When you don’t try, I stop wanting to come over.”
 
+!!! script "When you need a minute, or can’t find words"
+    - “I need to think about that. I’ll text you.”
+    - “I’m better in writing. Can we do this by message?”
+    - “I’m not upset. This is my face.”
+
 ## Nosy questions
 
 !!! keypoints "Key points"

@@ -1,0 +1,69 @@
+time: About 30 to 45 minutes
+updated: 2026-12-23
+care: This module talks about chests, mirrors, photos, pain, and feeling wrong in your body. Skip any lesson that isn’t for today.
+goals:
+  - Get through ordinary days in a body that keeps changing, or won’t change fast enough.
+  - Notice what your senses are telling you, including the annoying parts.
+  - Get dressed with less of a fight.
+  - Look at mirrors, photos, and other people’s timelines on your own terms.
+lessons:
+  - slug: lesson-1
+    title: Your voice
+    summary: Cracking, dropping, staying put, and what to do about the phone.
+    pause: When do you like the sound of yourself, even a little?
+  - slug: lesson-2
+    title: Skin, sweat, and smell
+    summary: The changes nobody puts on the poster.
+    pause: What’s one thing about your skin that feels like yours?
+  - slug: lesson-3
+    title: Clothes and chests
+    summary: Nothing fits, some of it’s wonderful, and you still have to leave the house.
+    pause: What do you wear when nobody’s coming over?
+  - slug: lesson-4
+    title: Mirrors, photos, and other people’s timelines
+    summary: Checking, avoiding, and comparing yourself to a stranger’s year three.
+    pause: Whose body do you compare yours to most?
+  - slug: lesson-5
+    title: When your body already takes a lot of work
+    summary: Loud senses, chronic pain, low energy, and changes that land on top of all that.
+    pause: What does your body ask for that you usually put off?
+practice:
+  title: What’s your body like lately?
+  intro: Mark what fits right now. Some of these are good news, some aren’t, and some are both.
+  options: [True lately, Sometimes, Not for me, Not sure]
+  groups:
+    - title: Living in it
+      items:
+        - I’ve gone a whole hour without thinking about how I look
+        - Some part of me finally looks or feels right
+        - I’m still waiting for something, and it’s hard
+        - {path: t, text: I love how my voice sounds now}
+        - {path: t, text: My chest runs my day}
+        - {path: e, text: I love how my skin feels now}
+        - {path: e, text: My voice runs my day}
+    - title: Getting dressed and being seen
+      items:
+        - I have one outfit I trust
+        - I avoid mirrors
+        - I check mirrors more than I want to
+        - I compare myself to people online
+        - There’s a recent photo of me that I like
+    - title: Senses and energy
+      items:
+        - Some fabrics, sounds, or smells are harder to take than they used to be
+        - I forget to eat, drink, or rest until it’s urgent
+        - Pain or illness was here before hormones were
+        - I’m more tired than people realize
+takeaways:
+  - Bodies change unevenly. A slow part isn’t a verdict on you.
+  - You can work with a body you don’t love yet.
+  - If something hurts, stop and change something. Pain isn’t a price you have to pay.
+  - Strangers post their best angle. You live with all of yours.
+reflection:
+  intro: Answer all of these, one of them, or none.
+  questions:
+    - What has your body gotten right lately?
+    - What would make tomorrow morning ten percent easier?
+    - What’s one thing you’re ready to stop checking, even for a day?
+closing: |
+  Next is [Desire, Touch, and Dating](../07/index.html). It’s frank without being graphic, and it’s fine to leave it for another day or skip it.

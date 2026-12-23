@@ -19,3 +19,9 @@ parts:
     modules:
       - {number: 4, title: Mixed Feelings, subtitle: "Grief, lost time, and missing something you wanted gone", live: true}
       - {number: 5, title: Other People, subtitle: "Partners, family, and strangers", live: true}
+  - number: 3
+    title: Your Body
+    blurb: Getting dressed, getting through the day, and getting close to people, if you want to.
+    modules:
+      - {number: 6, title: "Your Body, Day to Day", subtitle: "Voice, skin, clothes, mirrors, and a body that needs things", live: true}
+      - {number: 7, title: "Desire, Touch, and Dating", subtitle: "Wanting more, wanting less, and telling people", live: true}

@@ -34,6 +34,22 @@ If you’re thinking about it:
 
 If you can’t come out where you are, you’re not less real for eight hours a day. Look for small things that are yours: a ring, a playlist, a friend to text at lunch.
 
+## If you’ve been masking
+
+!!! keypoints "Key points"
+    - Hiding who you are takes energy, whatever you’re hiding.
+    - You can let go of one mask at a time.
+
+Some of us have been performing two things at once: a gender, and being a person who finds eye contact easy. You may have gotten so good at both that nobody noticed, including you.
+
+When one performance ends, the other can get harder to keep up. You might find you’re done with small talk, or that you can’t fake a laugh anymore. People may think hormones made you rude. You may just have run out of the energy you were spending.
+
+- Notice what’s an act, and who it’s for.
+- Drop one piece somewhere safe, such as headphones on or camera off.
+- Keep any mask you need for work or safety. You can take it off in the car.
+
+**You get to find out what you’re like when you aren’t working at it.**
+
 ## Finding your people
 
 !!! keypoints "Key points"

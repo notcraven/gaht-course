@@ -16,6 +16,14 @@ This course is about living with the changes. Questions about treatment belong w
 - Is it safe to have around my pets, kids, or partner?
 - What happens if I stop?
 
+## About your body and sex
+
+- Something about sex or desire has changed, and I’d like to talk about it. Is this common?
+- Something hurts, or bleeds. What could be causing it, and what can we do?
+- If I might want children, what should I know now?
+- Could you refer me to someone for voice, skin, or pelvic pain who’s good with trans patients?
+- I have another condition. How could it and my hormones affect each other?
+
 ## About everything
 
 - What should I expect in the next few months, and what would worry you?

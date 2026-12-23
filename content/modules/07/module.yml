@@ -1,0 +1,71 @@
+time: About 30 to 45 minutes
+updated: 2026-12-23
+care: This module talks frankly about sex, bodies, and safety. It isn’t graphic. You can skip any lesson, or all of it, and the course is still complete.
+goals:
+  - Notice how wanting, or not wanting, has changed for you.
+  - Leave room for a surprise about who you’re drawn to.
+  - Tell someone what feels good now, and what’s off limits.
+  - Decide how and when a date finds out you’re trans.
+lessons:
+  - slug: lesson-1
+    title: When wanting changes
+    summary: More, less, slower, or somewhere else entirely.
+    pause: What does wanting feel like for you lately, if it’s there?
+  - slug: lesson-2
+    title: When who you want changes
+    summary: Surprises, old labels, and nobody to report to.
+    pause: Is there a word for yourself you’ve outgrown, or one you’re curious about?
+  - slug: lesson-3
+    title: Touch, starting over
+    summary: Learning your own map, and handing someone else a copy.
+    pause: What kind of touch, from anyone, feels simple and good right now?
+  - slug: lesson-4
+    title: Dating
+    summary: Telling people, staying safe, and holding out for someone who’s glad.
+    pause: What would you like a date to be curious about, besides this?
+  - slug: lesson-5
+    title: Not now, or not ever
+    summary: Breaks, asexuality, hard histories, and a full life without it.
+    pause: What kind of closeness do you want more of, if any?
+practice:
+  title: What’s true for you?
+  intro: Mark what fits right now. None of these is a problem by itself. If you share this device, you may want to skip this one or turn on “Don’t keep anything.”
+  options: [True lately, Sometimes, Not for me, Not sure]
+  groups:
+    - title: Wanting
+      items:
+        - I want more than I used to
+        - I want less than I used to
+        - What I want has changed shape
+        - I’m drawn to people I didn’t expect
+        - I’m not interested, and I’m fine
+        - I miss wanting something
+    - title: Touch
+      items:
+        - I know what words I like for my body
+        - I can say stop, and be heard
+        - Some touch is off limits right now
+        - I’m curious to try something new
+        - Something hurts, and I haven’t told anyone
+    - title: Other people
+      items:
+        - I have a plan for telling a date I’m trans
+        - I’ve put up with less than I wanted
+        - Someone I’ve been close to has been glad about me
+takeaways:
+  - Desire can change size, speed, and direction. It can also stay exactly where it was.
+  - You can change your mind in the middle.
+  - Pain, bleeding, and fear are worth telling someone about.
+  - You’re looking for someone who’s glad, if you’re looking at all.
+reflection:
+  intro: Answer all of these, one of them, or none.
+  questions:
+    - What would you like to say yes to?
+    - What are you done saying yes to?
+    - What’s something you want someone to know before they touch you?
+closing: |
+  That’s the last module. You don’t have to feel settled. Most people are still unpacking.
+
+  Everything you marked and wrote is in [My notes](../../my-notes.html), to keep, share, or erase. Come back to any part of this whenever something shifts.
+
+  I’m glad you’re here.

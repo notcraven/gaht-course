@@ -1,6 +1,6 @@
 # Settling In
 
-A self-paced course for trans and nonbinary adults on testosterone or estrogen. Companion to Beyond Acceptance. All five modules are built.
+A self-paced course for trans and nonbinary adults on testosterone or estrogen. Companion to Beyond Acceptance. All seven modules are built.
 
 **Scope rule:** if a sentence would help someone choose, start, stop, or adjust a treatment, it doesn’t belong here. Treatment questions go to `content/pages/ask.md`.
 
