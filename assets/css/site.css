@@ -513,11 +513,12 @@ html[data-rs-theme=light] .topbar nav a:hover,html[data-rs-theme=light] .topbar 
 .rs-panel{border:3px solid var(--edge);box-shadow:6px 6px 0 var(--purple-fill);border-radius:var(--r)}
 
 /* Hero */
-.hero{background-color:var(--purple-fill);background-image:radial-gradient(rgba(255,255,255,.18) 1.7px,transparent 2px);background-size:13px 13px;border-bottom:4px solid var(--black)}
-.hero h1{color:#FFF8E7;font-size:calc(clamp(56px,9vw,112px) * var(--ts));line-height:.92;transform:rotate(-3deg);transform-origin:left bottom;text-shadow:5px 5px 0 #141414;-webkit-text-stroke:2px #141414;paint-order:stroke fill;margin:.15em 0 .35em}
+/* Each course has its own hero color so they are easy to tell apart. This one is the green of the plant in the hero picture. Text on it is #141414; cream fails contrast here. */
+.hero{background-color:#3CCB8E;background-image:radial-gradient(rgba(20,20,20,.13) 1.7px,transparent 2px);background-size:13px 13px;border-bottom:4px solid var(--black)}
+.hero h1{color:#FFF8E7;font-size:calc(clamp(56px,9vw,112px) * var(--ts));line-height:.92;transform:rotate(-3deg);transform-origin:left bottom;text-shadow:6px 6px 0 #141414;-webkit-text-stroke:9px #141414;stroke-linejoin:round;paint-order:stroke fill;margin:.15em 0 .35em}
 .hero .kicker{color:#141414}
-.hero .lede{color:#FFF8E7;font-weight:700}
-.hero .byline{color:#F1E9FF}
+.hero .lede{color:#141414;font-weight:700}
+.hero .byline{color:#141414}
 .hero .btn-primary{background:#FFD83B;color:#141414;box-shadow:5px 5px 0 #141414}
 .hero .btn-ghost{background:#FFF8E7;color:#141414;border-color:#141414;box-shadow:5px 5px 0 #FF4FA3}
 .hero-pic{background-color:#19B8C9;background-image:radial-gradient(rgba(20,20,20,.2) 1.7px,transparent 2px);background-size:13px 13px;border:4px solid #141414;box-shadow:8px 8px 0 #141414;border-radius:var(--r);padding:clamp(12px,2vw,22px)}
@@ -722,7 +723,7 @@ html[data-rs-focus=on] .reading .prose.has-focus>.admonition:not(.is-focus){opac
 /* Contrast: form field edges at 3:1 or better (WCAG 1.4.11) */
 .audit-field input,.audit-field select{border-color:var(--muted)}
 /* Contrast: focus rings that stay visible on colored surfaces */
-.hero :focus-visible{outline-color:#FFF8E7}
+.hero :focus-visible{outline-color:#141414}
 .glossary-band :focus-visible,.homebar :focus-visible{outline-color:#141414}
 .vs-btn:focus-visible{outline:3px solid currentColor;outline-offset:-7px}
 .steps a[aria-current]:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
@@ -788,7 +789,7 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .mod-n{background:var(--pcf,var(--pc))}
 
 /* Home page: where a returning learner left off */
-.hero-resume{margin:12px 0 0;color:#F1E9FF;font-size:calc(16px * var(--ts))}
+.hero-resume{margin:12px 0 0;color:#141414;font-size:calc(16px * var(--ts))}
 
 /* Partial progress: a half-filled dot for steps the learner has opened but not finished */
 .step-started-label{display:none}.is-started .step-started-label{display:inline}
@@ -1003,7 +1004,7 @@ blockquote p{margin:0}
 html[data-rs-quiet=on]{--dots:transparent;--display:var(--sans);--serif:var(--sans)}
 html[data-rs-quiet=on] body,html[data-rs-quiet=on] .hero,html[data-rs-quiet=on] .glossary-band,html[data-rs-quiet=on] .mod-prog>span,html[data-rs-quiet=on] .step-track span{background-image:none}
 html[data-rs-quiet=on] :is(.btn,.card,.kicker,.admonition,.admonition-title,.toc,.pager a,.lesson-cards a,.mod a,.mod-n,.how-steps li,.rs-btn,.rs-panel,.closing,.tool,.atlas-list>li,.hero-pic,.pp-preview,.bm-cards>li){box-shadow:none!important;transform:none!important}
-html[data-rs-quiet=on] .hero h1{transform:none;text-shadow:none;-webkit-text-stroke:0;font-size:calc(clamp(40px,6vw,72px))}
+html[data-rs-quiet=on] .hero h1{color:#141414;transform:none;text-shadow:none;-webkit-text-stroke:0;font-size:calc(clamp(40px,6vw,72px))}
 html[data-rs-quiet=on] :is(h1,h2,h3,.brand,.fwheel .wl0){letter-spacing:0;font-style:normal;font-weight:700}
 html[data-rs-quiet=on] :is(.tag,.kicker,.btn,.homebar a,.topbar nav a,.rs-btn){text-transform:none;letter-spacing:0}
 html[data-rs-quiet=on] *{transition:none!important}
@@ -1157,9 +1158,10 @@ html[data-rs-quiet=on] :is(.path,.admonition.story){box-shadow:none}
 @media print{.path{break-inside:avoid}}
 .admonition.story{padding-top:14px}.admonition.story .admonition-title{position:static;display:inline-block;margin:-28px 0 12px -8px}
 .path-only{border-width:0;border-top:1px solid var(--line);background:none;padding:16px 0 14px;margin:0;box-shadow:none!important;border-radius:0}
-.hero .path-pick{margin:0 0 24px}.hero .path-pick legend{color:#FFF8E7;font-size:calc(19px * var(--ts))}
+.hero .path-pick{margin:0 0 24px}.hero .path-pick legend{color:#141414;font-size:calc(19px * var(--ts))}
 .hero .audit-opt{background:#FFF8E7;color:#141414;border:3px solid #141414;min-height:52px;box-shadow:4px 4px 0 #141414}
 .hero .audit-opt:has(input:checked){background:#FF8CC4}
+.hero .audit-opt:has(input:focus-visible){outline-color:#141414}
 .door-list{padding-left:1.2em;max-width:68ch}.door-list li{margin:.5em 0}
 html[data-rs-quiet=on] .hero .audit-opt{box-shadow:none}
 html[data-path=t] .only-e,html[data-path=e] .only-t,html[data-path=t] li:has(>.only-e:only-child),html[data-path=e] li:has(>.only-t:only-child){display:none}
